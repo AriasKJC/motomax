@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoMax - Tienda de Motos Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJ8K2A1/D8U18G5L5H1Z31J0I4Xq7G51I9WnN5V5D2E555C9V7H7G5V7A5V7A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">MotoMax</a>
+                <div class="nav-links">
+                    <a href="#modelos" class="nav-link">Modelos</a>
+                    <a href="#categorias" class="nav-link">Categorías</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                    <button class="btn btn-primary">Reservar Prueba</button>
+                </div>
+                <button class="menu-toggle" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <span class="badge">Bienvenido a MotoMax</span>
+            <h1 class="title">Siente la Adrenalina en Cada Viaje</h1>
+            <p class="subtitle">Descubre nuestra colección de motos de élite con tecnología de punta, diseño exclusivo y rendimiento sin igual.</p>
+            
+            <div class="hero-image-container">
+                <img src="moto2.jpg" alt="Moto Deportiva en Carretera" class="hero-image" id="heroImage">
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#modelos" class="btn btn-primary">Explorar Modelos</a>
+                <a href="#contacto" class="btn btn-secondary">Ver Financiación</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="modelos" class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Modelos Destacados</h2>
+                <p>Selecciona la moto que define tu estilo.</p>
+            </div>
+
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="0">kawasaki versys-x 300</button>
+                <button class="tab-btn" data-tab="1">kawasaki ninja 400r</button>
+                <button class="tab-btn" data-tab="2">kawasaki ninja h2r</button>
+            </div>
+
+            <div class="model-details">
+                <div class="model-image">
+                    <img id="modelImage" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop" alt="Modelo de moto destacado">
+                </div>
+                <div class="model-info">
+                    <span class="category-badge" id="modelCategory">Sport</span>
+                    <h3 id="modelName">Thunderbolt X</h3>
+                    <p id="modelDescription">La máquina deportiva perfecta para velocidad extrema.</p>
+
+                    <div class="specs-section">
+                        <h4>Especificaciones Clave</h4>
+                        <div class="specs-grid" id="specsGrid">
+                            </div>
+                    </div>
+
+                    <div class="price-section">
+                        <div>
+                            <p class="price-label">Precio Inicial</p>
+                            <span class="price" id="modelPrice">$18,999</span>
+                        </div>
+                        <button class="btn btn-primary">Solicitar Cotización</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categorias" class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explora por Categoría</h2>
+                <p>Encuentra el tipo de moto que se adapte a tu estilo de vida.</p>
+            </div>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Sport</h3>
+                    <p>Velocidad y diseño aerodinámico.</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-hand-rock"></i></div>
+                    <h3>Cruiser</h3>
+                    <p>Poder, estilo y un viaje relajado.</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Adventure</h3>
+                    <p>Máximo rendimiento todoterreno.</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-road"></i></div>
+                    <h3>Naked</h3>
+                    <p>Pura máquina, sin carenado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Catálogo Completo</h2>
+                <p>Todas nuestras motos disponibles para entrega inmediata.</p>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para tu próxima aventura?</h2>
+                <p>Agenda una prueba de manejo hoy y siente el poder de MotoMax en persona.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">Agenda una Prueba</button>
+                    <button class="btn btn-secondary">Chatear con un Asesor</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">MotoMax</a>
+                    <p class="tagline">Tu destino para motos premium.</p>
+                </div>
+                <div>
+                    <h4>Modelos</h4>
+                    <ul>
+                        <li><a href="#modelos">Sport</a></li>
+                        <li><a href="#modelos">Cruiser</a></li>
+                        <li><a href="#modelos">Adventure</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Compañía</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="#">Blog y Noticias</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MotoMax. Todos los derechos reservados. Diseñado para la **pasión**.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
